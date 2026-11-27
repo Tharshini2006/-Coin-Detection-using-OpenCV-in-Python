@@ -131,8 +131,10 @@ plt.show()
 ## Output
 
 
-<img width="1203" height="402" alt="image" src="https://github.com/user-attachments/assets/b902c9b1-cc87-403f-afa9-75e7dbb5f00c" />
-<img width="1462" height="243" alt="image" src="https://github.com/user-attachments/assets/44a8d7a9-dee8-403e-9c39-e895500e3b5d" />
+<img width="579" height="283" alt="{FAEC9FA0-55D7-4419-9EE8-8964158B79F9}" src="https://github.com/user-attachments/assets/293866fe-3403-4e9f-8489-9b903d25fdd7" />
+<img width="638" height="181" alt="{CEE7F60D-6059-4C8D-ADD0-1A121431C6CF}" src="https://github.com/user-attachments/assets/d1c2c4a0-fd91-4489-9344-14c4c7b2f04b" />
+
+
 
 ## Result
 Thus, coins in the given image were successfully detected and counted using OpenCV through image preprocessing, edge detection, and contour detection techniques.
